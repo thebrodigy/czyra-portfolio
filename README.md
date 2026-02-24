@@ -42,12 +42,12 @@ npm start
 ```
 czyra-portfolio/
 ├── app/
+│   ├── components/
+│   │   ├── Navbar.tsx        # Sticky nav with mobile menu
+│   │   └── ThemeToggle.tsx   # Dark/light mode toggle
 │   ├── globals.css       # Global styles, font imports, CSS vars
 │   ├── layout.tsx        # Root layout with metadata
 │   └── page.tsx          # Main page (all sections)
-├── components/
-│   ├── Navbar.tsx        # Sticky nav with mobile menu
-│   └── ThemeToggle.tsx   # Dark/light mode toggle
 ├── tailwind.config.js    # Tailwind + color palette config
 ├── tsconfig.json
 └── package.json
