@@ -1,8 +1,8 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import Navbar from '@/components/Navbar'
 import Image from 'next/image'
+import Navbar from './components/Navbar'
 
 /* ─── Scroll-reveal hook ─── */
 function useReveal() {
@@ -355,10 +355,13 @@ export default function Home() {
               The detail-lover<br />behind your business.
             </h2>
             <p className="text-bluegrey-500 dark:text-bluegrey-300 leading-relaxed mb-4">
-              Hi! I'm <strong className="text-bluegrey-700 dark:text-cream-200">Czyra Fenix</strong> — a certified virtual assistant with a background in executive support and business operations. I thrive in fast-paced environments and love transforming chaos into calm, structured workflows.
+              Hi! I'm <strong className="text-bluegrey-700 dark:text-cream-200">Czy.</strong> a virtual assistant who specializes in providing administrative support that keeps businesses organized and running seamlessly. I have experience handling administrative responsibilities that require accuracy, structure, and professionalism, including documentation, record management, and client support. 
             </p>
             <p className="text-bluegrey-500 dark:text-bluegrey-300 leading-relaxed mb-8">
-              When I'm not organizing inboxes or scheduling back-to-back calls, you'll find me sipping matcha and color-coding my own life. (Yes, really. No shame.)
+              I like to ensure everything is structured and professional, so your operations stay efficient. If you are looking for someone who can manage details carefully and work independently, I aim to be a dependable support for your business operations.
+            </p>
+            <p className="text-bluegrey-500 dark:text-bluegrey-300 leading-relaxed mb-8">
+              When I'm not organizing inboxes or scheduling back-to-back calls, you'll find me playing with my babies (A Siberian Husky, a Boston Terrier, and 6 Colorfur Cats).
             </p>
             <div className="flex flex-wrap gap-2.5">
               {['Email Management', 'Calendar Wizard', 'Project Coordination', 'Travel Planning', 'Data Entry', 'Social Media Support', 'Document Prep', 'Research'].map((skill, i) => (
@@ -540,10 +543,8 @@ export default function Home() {
           {/* Social links */}
           <div className="flex justify-center flex-wrap gap-3 mt-12">
             {[
-              { icon: '📧', label: 'Email Me',   href: 'mailto:hello@czyrafenix.com' },
-              { icon: '💼', label: 'LinkedIn',   href: '#' },
-              { icon: '📸', label: 'Instagram',  href: '#' },
-              { icon: '🐦', label: 'X / Twitter', href: '#' },
+              { icon: '📧', label: 'Email Me',   href: 'mailto:janeczyra09@gmail.com' },
+              { icon: '💼', label: 'LinkedIn',   href: 'https://www.linkedin.com/in/czyra-jane-fenix-4941a8272/' },
             ].map((s) => (
               <a
                 key={s.label}

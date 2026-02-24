@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description:
     'Professional virtual administrative assistant helping entrepreneurs and executives reclaim their time. Expert in inbox management, scheduling, project coordination, and more.',
   keywords: 'virtual assistant, administrative assistant, executive support, remote assistant, Czyra Fenix',
+  icons: { icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>" },
 }
 
 export default function RootLayout({
